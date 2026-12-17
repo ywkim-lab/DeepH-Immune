@@ -45,7 +45,7 @@ def threshold_metrics(y, p, threshold=0.5):
     }
 
 
-def bootstrap_discrimination_ci(y, p, n_boot=2000, seed=42):
+def bootstrap_discrimination_ci(y, p, n_boot=10000, seed=42):
     y = np.asarray(y).astype(int)
     p = np.asarray(p)
     rng = np.random.default_rng(seed)

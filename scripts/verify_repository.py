@@ -15,8 +15,8 @@ def need(path):
 
 
 def main():
-    train_csv = need(ROOT / "data/training/ImmuScope_7092_trainable_fullMHC281_allelebalanced.csv")
-    ext_csv = need(ROOT / "data/external/ImmuScope_external2_154_trainable_fullMHC281.csv")
+    train_csv = need(ROOT / "data/training/DeepH_Immune_7092_trainable_fullMHC281_allelebalanced.csv")
+    ext_csv = need(ROOT / "data/external/DeepH_Immune_CEDAR_External_validation_mapped_full_MHC281_309.csv")
     train = pd.read_csv(train_csv, low_memory=False)
     ext = pd.read_csv(ext_csv, low_memory=False)
 

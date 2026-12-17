@@ -11,7 +11,7 @@ def repository_root() -> Path:
 
 
 def default_training_csv() -> Path:
-    return repository_root() / "data" / "training" / "ImmuScope_7092_trainable_fullMHC281_allelebalanced.csv"
+    return repository_root() / "data" / "training" / "DeepH_Immune_7092_trainable_fullMHC281_allelebalanced.csv"
 
 
 def default_training_feature_dir() -> Path:

@@ -102,7 +102,7 @@ def main():
     fig, ax = plt.subplots(figsize=(5.2, 5.0))
     ax.plot(fpr, tpr, lw=2, label=f"5-fold ensemble (AUROC={disc['AUROC']:.3f})")
     ax.plot([0,1],[0,1], "--", lw=1, label="Random")
-    ax.set(xlabel="False Positive Rate", ylabel="True Positive Rate", title="ImmuScope external2 validation (N=154)")
+    ax.set(xlabel="False Positive Rate", ylabel="True Positive Rate", title="ImmuScope external2 validation (N=309)")
     ax.legend(loc="lower right", frameon=False); fig.tight_layout()
     fig.savefig(figdir / "ROC_ensemble.png", dpi=600, bbox_inches="tight"); plt.close(fig)
 
