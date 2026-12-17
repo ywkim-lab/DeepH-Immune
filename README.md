@@ -91,8 +91,6 @@ DeepH-Immune/
 └── README.md
 ```
 
-> The tree documents the intended project organization; check the repository for the files included in the current release.
-
 ## Model architecture
 
 ### Branch I — residue-level peptide–MHC-II interactions
