@@ -124,7 +124,7 @@ If you use DeepH-Immune, please cite:
 > Khanal J, Kim Y, Kim T, Kim Y. **MHC-II immunogenicity prediction via residue-level peptide–MHC interaction learning and protein language models.** *Briefings in Bioinformatics*. Accepted manuscript.
 ## License and contact
 
-Please consult the repository for its current license and issue tracker. Questions about reproducing the methods or using the code can be submitted through [GitHub Issues](https://github.com/ywkim-lab/DeepH-Immune/issues).
+Please consult the repository for its current license and issue tracker. Questions about reproducing the methods or using the code can be submitted through [GitHub Issues](https://github.com/ywkim-lab/DeepH-Immune/issues) or direct contact to the email: jbkkor2014@gmail.com (Jhabindra Khanal).
 
 
 
