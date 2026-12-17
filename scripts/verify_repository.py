@@ -23,7 +23,7 @@ def main():
     assert len(train) == 7092
     assert train["Immunogenicity"].value_counts().to_dict() == {0: 3546, 1: 3546}
     assert train["MHC_allele"].nunique() == 46
-    assert len(ext) == 154
+    assert len(ext) == 309
     assert int((ext.Immunogenicity == 1).sum()) == 202
     assert int((ext.Immunogenicity == 0).sum()) == 107
     assert train["MHC_aligned_281"].astype(str).str.len().eq(281).all()
