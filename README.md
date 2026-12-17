@@ -4,6 +4,7 @@
 
 DeepH-Immune is a deep learning framework for predicting peptide–MHC class II (pMHC-II) immunogenicity. The framework combines compact convolutional transformer (CCT) sequence encoders, peptide-to-MHC cross-attention, candidate binding-core modeling, and frozen ESM-2 protein language model features.
 
+<img width="4566" height="1632" alt="Figure_1" src="https://github.com/user-attachments/assets/e9409445-446d-4ae0-886c-f675b0ec0644" />
 
 
 
