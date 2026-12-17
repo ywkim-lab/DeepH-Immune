@@ -54,7 +54,7 @@ python external_validation/run_external_validation.py
 ```text
 DeepH-Immune/
 ├── data/
-│   ├── training/                   # Training CSV/metadata; large training ESM-2 arrays excluded
+│   ├── training/                   # Training CSV/metadata; large training ESM-2 arrays 
 │   ├── external/                   # External-validation inputs (check available arrays)
 │   ├── metadata.json
 │   └── README.md
